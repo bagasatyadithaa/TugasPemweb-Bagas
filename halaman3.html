@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Request Project | Bagas Satya Aninditha</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS Khusus Halaman Kontak */
+        #contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .radio-group {
+            text-align: left;
+        }
+
+        .radio-group label {
+            margin-right: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Bagas Satya Aninditha</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="halaman2.html">Portofolio</a></li>
+                    <li><a href="halaman3.html" class="active">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="kontak">
+        <div class="container">
+            <h2 style="margin-top: 0;">Formulir Request Project ✍️</h2>
+            <p style="text-align: center;">Sampaikan kebutuhan proyek website Anda melalui formulir di bawah ini.</p>
+
+            <form id="contact-form" action="#" method="POST">
+                
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Cth: Budi Santoso" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Cth: budi@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="layanan">Jenis Layanan yang Dibutuhkan:</label>
+                    <select id="layanan" name="layanan" required>
+                        <option value="">-- Pilih Jenis Proyek --</option>
+                        <option value="website-company">Website Company Profile</option>
+                        <option value="website-ecom">Website E-Commerce</option>
+                        <option value="landing-page">Landing Page Promosi</option>
+                        <option value="revisi-web">Revisi/Maintenance Website Lama</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deskripsi">Deskripsi Singkat Proyek:</label>
+                    <textarea id="deskripsi" name="deskripsi" placeholder="Jelaskan secara singkat apa yang Anda butuhkan (fitur, target, dll.)" required></textarea>
+                </div>
+                
+                <div class="form-group radio-group">
+                    <label>Prioritas Pengerjaan:</label>
+                    <div>
+                        <input type="radio" id="low" name="prioritas" value="Rendah" required>
+                        <label for="low">Biasa (Santai)</label>
+
+                        <input type="radio" id="medium" name="prioritas" value="Sedang">
+                        <label for="medium">Sedang (1-2 Bulan)</label>
+                        
+                        <input type="radio" id="high" name="prioritas" value="Tinggi">
+                        <label for="high">Tinggi (Mendesak)</label>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group" style="text-align: left;">
+                    <input type="checkbox" id="syarat" name="syarat" required>
+                    <label for="syarat">Saya setuju untuk dihubungi via email terkait request ini.</label>
+                </div>
+
+                <div class="form-group" style="text-align: center;">
+                    <button type="submit" class="button">Kirim Request Project</button>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bagas Satya. Portofolio dibuat untuk Tugas Mata Kuliah Pemrograman Web. | Link: <a href="https://itpln.ac.id" target="_blank">ITPLN</a></p>
+    </footer>
+
+</body>
+</html>

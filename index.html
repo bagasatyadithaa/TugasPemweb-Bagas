@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | Portofolio Bagas Satya Aninditha</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS Khusus Halaman Index */
+        .hero {
+            background: #e9ecef;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            text-align: left;
+        }
+
+        .hero-content img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            text-align: left;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            min-width: 150px;
+            text-align: center;
+        }
+
+        .skill-bar {
+            background: #eee;
+            border-radius: 5px;
+            height: 10px;
+            margin-top: 5px;
+        }
+
+        .skill-progress {
+            background: #28a745;
+            height: 100%;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Bagas Satya Aninditha</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="halaman2.html">Portofolio</a></li>
+                    <li><a href="halaman3.html">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="fotobagas.jpeg" alt="Foto Diri Anda">
+                <div>
+                    <h2>Halo, Saya Bagas </h2>
+                    <p style="font-size: 1.2em;">Seorang Mahasiswa Teknik Informatika ITPLN yang bersemangat dalam Pengembangan Web dan Analisis Data.</p>
+                    <a href="halaman2.html" class="button">Lihat Proyek</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 style="margin-top: 0;">Tentang Saya 🚀</h2>
+            <div class="about-grid">
+                <div>
+                    <h3>Latar Belakang & Pendidikan</h3>
+                    <p>Saya Bagas, seorang pembelajar yang antusias di bidang teknologi. Saat ini menempuh pendidikan di Institut Teknologi PLN (ITPLN), jurusan Teknik Informatika.</p>
+                    <p>Fokus studi saya meliputi struktur data, basis data, dan pengembangan aplikasi berbasis cloud.</p>
+                </div>
+                <div>
+                    <h3>Minat & Tujuan</h3>
+                    <ul>
+                        <li>Minat Utama: Pengembangan Front-end menggunakan React/Vue.</li>
+                        <li>Hobi: Membaca buku fiksi ilmiah, coding challenge, dan fotografi.</li>
+                        <li>Tujuan Karir: Menjadi Full-Stack Developer profesional yang berkontribusi pada proyek-proyek inovatif.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="background-color: #f4f4f4;">
+        <div class="container">
+            <h2>Keahlian Teknis 🛠️</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h4>HTML & CSS</h4>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <h4>JavaScript</h4>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <h4>Python</h4>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <h4>MySQL</h4>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <h4>UI/UX Design</h4>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 60%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bagas Satya. Portofolio dibuat untuk Tugas Mata Kuliah Pemrograman Web. | Link: <a href="https://itpln.ac.id" target="_blank">ITPLN</a></p>
+    </footer>
+
+</body>
+</html>
